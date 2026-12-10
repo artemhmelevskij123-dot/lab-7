@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="uk"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Динамічна таблиця</title><link rel="stylesheet" href="style.css">
+<script src="vendor/jquery.min.js" defer></script><script src="characters.js" defer></script>
+</head><body><main class="container">
+<nav><a href="index.html">Анімації</a><a href="survey.php">Анкета</a><a href="jokes.html">Жарти</a><a href="characters.html">Таблиця (бонус)</a></nav>
+<h1>Динамічна таблиця</h1><p class="intro">Бонусне завдання • jQuery та API ВНТУ</p>
+<section class="panel"><div class="toolbar"><button id="refresh">Оновити дані</button><button id="sort-name" class="secondary">За іменем</button><button id="sort-affiliation" class="secondary">За фракцією</button></div>
+<p id="table-status" aria-live="polite">Завантаження…</p>
+<div style="overflow-x:auto"><table><thead><tr><th>Ім’я</th><th>Фракція</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+</main></body></html>
